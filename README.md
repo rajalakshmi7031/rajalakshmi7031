@@ -5,7 +5,7 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="YOUR_DARK_BANNER_URL">
     <source media="(prefers-color-scheme: light)" srcset="YOUR_LIGHT_BANNER_URL">
-    <img src="C:\Users\kathi\Downloads\profile.png (1).png" width="100%" alt="Profile Banner">
+    <img src="./profile.png (1).png" width="100%" alt="Profile Banner">
   </picture>
 </p>
 
@@ -55,7 +55,7 @@
 </td>
 
 <td width="35%" align="center" valign="middle">
-<img src="C:\Users\kathi\Downloads\profile.png (1).png" width="100%" alt="Developer Illustration">
+<img src="./profile.png (1).png" width="100%" alt="Developer Illustration">
 </td>
 </tr>
 </table>
