@@ -2,11 +2,7 @@
 <!-- ==================== PROFILE BANNER ==================== -->
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="YOUR_DARK_BANNER_URL">
-    <source media="(prefers-color-scheme: light)" srcset="YOUR_LIGHT_BANNER_URL">
-    <img src="./profile.png (1).png" width="100%" alt="Profile Banner">
-  </picture>
+  <img src="./banner.png" width="100%" alt="Profile Banner">
 </p>
 
 <!-- ==================== INTRODUCTION ==================== -->
