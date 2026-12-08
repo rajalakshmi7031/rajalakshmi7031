@@ -146,13 +146,6 @@
   <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&hide_border=true&title_color=EF93C4&text_color=F8BBD0&bg_color=1A1B27" alt="Top Languages">
 </p>
 
-<!-- ==================== GITHUB STREAK ==================== -->
-
-<h2 align="center">🔥 GitHub Contribution Streak</h2>
-
-<p align="center">
-  <img width="70%" src="https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME&hide_border=true&background=1A1B27&ring=FF69B4&fire=EF93C4&currStreakLabel=F8BBD0&sideLabels=F8BBD0&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=EF93C4" alt="GitHub Streak">
-</p>
 
 <!-- ==================== ACTIVITY GRAPH ==================== -->
 
